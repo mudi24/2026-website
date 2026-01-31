@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # 部署配置（包含敏感信息）
 deploy.config.js
+
+# Vercel
+.vercel
